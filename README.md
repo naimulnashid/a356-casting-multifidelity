@@ -4,6 +4,14 @@ End-to-end **OpenFOAM v2606** + **PyTorch** multi-fidelity computational casting
 
 ---
 
+## 3D Coupled Filling → Solidification Simulation (`OpenFOAM v2606`)
+
+https://github.com/user-attachments/assets/48cce485-3087-462d-ad3d-382072c18c89
+
+*Closed-loop 3D OpenFOAM verification at the `torch.autograd` optimal recipe (`T_pour = 711.7 °C`, `T_mold = 322.5 °C`, `v_gate = 0.645 m/s`): Stage 1 VOF bottom-gated mold filling (`0.02 → 1.16 s`, `95.3%` calm fill) seamlessly coupled cell-by-cell into Stage 2 CHT directional solidification (`2.2 → 66.2 s`, `Min UTS = 299.0 MPa`, `PorousVol = 0.26%`).*
+
+---
+
 ## Key Highlights
 
 * **Custom OpenFOAM v2606 C++ Physics & Post-Processing:**
