@@ -38,18 +38,6 @@ https://github.com/user-attachments/assets/48cce485-3087-462d-ad3d-382072c18c89
 
 ---
 
-## Visual Results
-
-| Phase 1 Experimental Cylinder Validation (`2.1 µm` MAE) | Continuous Cooling Curves (`MF-Res DeepONet`, `R² = 0.9987`) |
-| :---: | :---: |
-| ![Santamaría Cylinder Validation](figures/fig0_santamaria_validation.png) | ![DeepONet Cooling Curves](figures/fig1_deeponet_cooling_curves.png) |
-
-| Full-Field 2D Maps + 2D Uncertainty $\sigma(x,z)$ | Safe Process Map, Pareto Front & 25-Zone Industrial LPDC Check |
-| :---: | :---: |
-| ![Full-Field 2D Casting Maps](figures/fig2_fullfield_maps.png) | ![Inverse Casting Design](figures/fig4_inverse_casting_design.png) |
-
----
-
 ## Repository Structure
 
 ```text
