@@ -1,0 +1,32 @@
+# Virtual environments & Python caches
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large OpenFOAM simulation binaries, parallel partitions & compiled dynamicCode
+processor*/
+dynamicCode/
+constant/polyMesh/
+constant/*/polyMesh/
+0.*/
+[1-9]*/
+log.*
+*.foam
+*.tar.gz
+*.zip
+linux64*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local-only notes, papers, presentations, raw unpacked per-run CSVs & video binaries
+docs/
+data/raw_runs/
+ml/make_slides.py
+*.pptx
+*.pdf
+*.mp4
+*.avi
